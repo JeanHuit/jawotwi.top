@@ -1,12 +1,13 @@
 ---
 title: "GH-Link vs Visa/Mastercard: What Happened to Ghana's Homegrown Payment Card?"
-date: 2026-09-01T08:00:00Z
+date: 2026-08-31T15:17:03Z
 draft: false
+description: "In 2012, the Ghana Interbank Payment and Settlement Systems (GhIPSS) launched **GH-Link** — a domestic EMV card scheme tailor-made for Ghanaians. The vision was bold: a secure, affordable alternative"
 author: John Awotwi
-category: Technology
-tags: [gh-link, payments, fintech, ghana, ghipss, digital-payments]
-keywords: [gh-link card, ghipss, ghana payments, domestic card scheme, visa mastercard ghana, fintech ghana]
-excerpt: "Ghana launched GH-Link in 2012 as a homegrown alternative to Visa and Mastercard. Fourteen years later, it's losing ground. Here's what happened and why it matters."
+category: Blogging
+tags: ["gh-link", "payments", "fintech", "ghana", "ghipss", "digital-payments"]
+keywords: ["gh-link", "payments", "fintech", "ghana", "ghipss", "digital-payments"]
+excerpt: "In 2012, the Ghana Interbank Payment and Settlement Systems (GhIPSS) launched **GH-Link** — a domestic EMV card scheme tailor-made for Ghanaians. The"
 ---
 
 ## The Promise

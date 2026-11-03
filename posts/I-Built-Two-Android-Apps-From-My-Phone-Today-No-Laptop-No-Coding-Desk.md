@@ -1,10 +1,13 @@
 ---
 title: "I Built Two Android Apps From My Phone Today — No Laptop, No Coding Desk"
-created: 2026-10-02
-date: 2026-10-02
-tags: [hermes-agent, android, automation, github, telegram, mobile, apps]
-keywords: [build android apk from phone, android app without laptop, ai agent builds app, github actions android, play protect blocked app, hermes agent telegram]
-excerpt: "Two app projects landed in my inbox as GitHub invitations. By the end of the day both had working installable apps — and I never opened a laptop."
+date: 2026-10-02T00:00:00Z
+draft: false
+description: "Today I took two Android app projects from \"someone shared the code with me\" to \"here's the installable app file\" — and I did the whole thing from my phone, inside a Telegram chat with Hermes, my AI a"
+author: John Awotwi
+category: Blogging
+tags: ["hermes-agent", "android", "automation", "github", "telegram", "mobile", "apps"]
+keywords: ["hermes-agent", "android", "automation", "github", "telegram", "mobile", "apps"]
+excerpt: Today I took two Android app projects from "someone shared the code with me" to "here's the installable app file" — and I did the whole thing from my
 ---
 
 # I Built Two Android Apps From My Phone Today — No Laptop, No Coding Desk

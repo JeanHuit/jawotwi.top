@@ -1,8 +1,13 @@
 ---
 title: "From Welfare Contributions to Sustainability: A Simple Model for Predicting the Future of Sectorial Welfare Funds"
-created: 2026-10-03
-date: 2026-10-03
-tags: [welfare, actuarial-modelling, ghana, sectorial-funds, sustainability, data, decision-support]
+date: 2026-10-03T00:00:00Z
+draft: false
+description: "Welfare schemes are built around a simple principle: members contribute regularly into a common fund, and the fund provides financial assistance when members experience defined life events such as ber"
+author: John Awotwi
+category: Blogging
+tags: ["welfare", "actuarial-modelling", "ghana", "sectorial-funds", "sustainability", "data", "decision-support"]
+keywords: ["welfare", "actuarial-modelling", "ghana", "sectorial-funds", "sustainability", "data", "decision-support"]
+excerpt: "Welfare schemes are built around a simple principle: members contribute regularly into a common fund, and the fund provides financial assistance when"
 ---
 
 ## How a simple statistical model can help welfare bodies understand the effect of claims on their funds

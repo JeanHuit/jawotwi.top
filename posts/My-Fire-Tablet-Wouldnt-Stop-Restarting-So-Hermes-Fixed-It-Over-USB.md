@@ -1,12 +1,13 @@
 ---
-title: "My Fire Tablet Wouldn't Stop Restarting — So Hermes Fixed It Over USB"
-date: 2026-09-08T08:00:00Z
+title: My Fire Tablet Wouldn't Stop Restarting — So Hermes Fixed It Over USB
+date: 2026-09-07T22:09:43Z
 draft: false
+description: "My Amazon Fire HD 8 (2020) started doing something deeply annoying: restarting \"on the regular,\" and almost on cue whenever I launched an app. Full restarts, too — Amazon logo, boot animation, the wor"
 author: John Awotwi
-category: Technology
-tags: [fire-tablet, amazon, android, adb, fire-os, troubleshooting, debugging, ai-assistant, hermes-agent]
-keywords: [fire tablet restarting, fire hd 8 reboot loop, adb fix fire tablet, amazon dcpms crash, fire os soft reboot, hermes agent]
-excerpt: "My Amazon Fire HD 8 kept restarting every few hours — and whenever I opened an app. Turns out it wasn't dying hardware at all. It was a crash-looping Amazon service, a wedged kids profile, and a reboot illusion that only shows up in the logs."
+category: Blogging
+tags: ["fire-tablet", "amazon", "android", "adb", "fire-os", "troubleshooting", "debugging", "ai-assistant", "hermes-agent"]
+keywords: ["fire-tablet", "amazon", "android", "adb", "fire-os", "troubleshooting", "debugging", "ai-assistant", "hermes-agent"]
+excerpt: "My Amazon Fire HD 8 (2020) started doing something deeply annoying: restarting \"on the regular,\" and almost on cue whenever I launched an app. Full re"
 ---
 
 # My Fire Tablet Wouldn't Stop Restarting — So Hermes Fixed It Over USB
