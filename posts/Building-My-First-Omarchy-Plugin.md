@@ -1,12 +1,13 @@
 ---
-title: "Building My First Omarchy Plugin"
-created: 2026-08-23T00:00:00Z
-date: 2026-08-23T00:00:00Z
+title: Building My First Omarchy Plugin
+date: 2026-08-23T00:00:00ZT00:00:00Z
+draft: false
+description: "I work across several machines, and I use Syncthing to keep a folder of stuff identical on all of them. Inside that folder lives my Obsidian vault — a pile of markdown files that I already think of as"
 author: John Awotwi
-description: "A synced todo bar widget for Omarchy, powered by Obsidian markdown and Syncthing."
-category: Software
-excerpt: "I wanted my todos on every machine and in my top bar. Omarchy plugins run on Quickshell, so the answer was a file-backed widget that watches an Obsidian vault instead of building a server."
-status: published
+category: Blogging
+tags: []
+keywords: []
+excerpt: "I work across several machines, and I use Syncthing to keep a folder of stuff identical on all of them. Inside that folder lives my Obsidian vault — a"
 ---
 
 # Building My First Omarchy Plugin
